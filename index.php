@@ -1,6 +1,6 @@
 <?php
 require_once __DIR__ . '/config/database.php';
-$page_title = 'Beranda — Pendaftaran Pelatihan Masyarakat';
+$page_title = 'Beranda PelatihanKu';
 $active_page = 'beranda';
 $base_path = '';
 

@@ -1,29 +1,38 @@
-# Sistem Pendaftaran Pelatihan Masyarakat (PAS RPL 2026)
+# PelatihanKu — Sistem Pendaftaran Pelatihan Masyarakat
+
+Aplikasi web berbasis arsitektur *3-tier* (HTML/CSS/JS, PHP, MySQL) untuk mengelola pendaftaran pelatihan masyarakat, validasi kuota otomatis, verifikasi peserta, presensi, dan rekapitulasi laporan secara terpusat.
 
 - **Nama:** Syafira Az-Zahra
-- **NPM:** 24400304013
-- **Proyek:** Proyek 13 — Sistem Pendaftaran Pelatihan Masyarakat (Tema 3: Layanan Masyarakat dan Komunitas)
-- **Mata Kuliah:** Rekayasa Perangkat Lunak (26TJ453025)
+- **NPM:** 24400304013 (Proyek 13 — Tema 3)
+- **Mata Kuliah:** Rekayasa Perangkat Lunak (Semester 5)
+- **Program Studi:** Teknik Komputer, Fakultas Teknik, Universitas Borneo Tarakan
 
-## Struktur Folder
-- `01_LAPORAN/` — Laporan PAS
-- `02_REQUIREMENT/` — Analisis kebutuhan (FR/NFR & Stakeholder)
-- `03_UML_ARSITEKTUR/` — Use Case, Activity/Sequence, Class/ERD, Architecture Diagram
-- `04_PRODUK_SOURCE/` — Source code aplikasi web (PHP, MySQL, HTML, CSS)
-- `05_TEST_EVIDENCE/` — Test Case & screenshot bukti pengujian
-- `06_RISK_MAINTENANCE/` — Risk Register & Change Request
-- `07_GIT_EVIDENCE/` — Bukti riwayat Git
-- `08_PRESENTASI/` — Slide presentasi & materi demo
-- `09_REFLEKSI/` — Refleksi individu (300–500 kata)
+## Teknologi yang Digunakan
+- **Frontend:** HTML5, CSS3, JavaScript
+- **Backend:** PHP (Apache via Laragon 5)
+- **Database:** MySQL (`db_pelatihan_masyarakat`)
 
-## Cara Menjalankan di Laragon 5
-1. Ekstrak folder ini ke `C:\laragon\www\`.
-2. Jalankan **Start All** di Laragon 5 (Apache & MySQL).
-3. Buka HeidiSQL / phpMyAdmin, lalu *import* file `04_PRODUK_SOURCE/pelatihan.sql`.
-4. Buka browser dan akses: `http://localhost/PAS_RPL_24400304013_SyafiraAzZahra/04_PRODUK_SOURCE/`.
+## Cara Menjalankan di Lokal (Laragon)
+1. Salin folder source code ke direktori `C:\laragon\www\pelatihanku`.
+2. Jalankan **Laragon** dan klik **Start All** (Apache & MySQL aktif).
+3. Buka **HeidiSQL / phpMyAdmin**, buat database baru bernama `db_pelatihan_masyarakat`, lalu impor file `.sql` dari folder `04_PRODUK_SOURCE/`.
+4. Buka browser dan akses `http://localhost/pelatihanku`.
 
-## Akun Demo Awal
-(Password untuk semua akun demo: `password123`)
-- **Admin:** `admin@pelatihan.id`
-- **Panitia:** `panitia@pelatihan.id`
-- **Peserta:** `peserta@pelatihan.id`
+## Akun Uji Coba
+- **Admin:** *(isi email/username & password admin)*
+- **Panitia:** *(isi email/username & password panitia)*
+- **Peserta:** *(bisa daftar akun baru langsung dari halaman registrasi)*
+
+## Struktur Folder Pengumpulan
+- `01_LAPORAN/` — Laporan PAS RPL lengkap (PDF)
+- `02_REQUIREMENT/` — Analisis kebutuhan (`FR` & `NFR`)
+- `03_UML_ARSITEKTUR/` — Diagram UML & Arsitektur (`draw.io` / PNG)
+- `04_PRODUK_SOURCE/` — Source code aplikasi & file database `.sql`
+- `05_TEST_EVIDENCE/` — 8 bukti screenshot pengujian (`TC-01` s.d. `TC-08`)
+- `06_RISK_MAINTENANCE/` — *Risk Register* & *Change Request* (`CR-01`)
+- `07_GIT_EVIDENCE/` — Bukti screenshot Git & GitHub
+- `08_PRESENTASI/` — Slide presentasi (PDF) & tautan video demo
+- `09_REFLEKSI/` — Refleksi individu (PDF)
+
+## Tautan Video Demonstrasi
+- *(tempel link YouTube Unlisted / Google Drive di sini setelah diunggah)*

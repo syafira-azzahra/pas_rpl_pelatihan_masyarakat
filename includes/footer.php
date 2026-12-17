@@ -1,7 +1,7 @@
 </main>
 <footer class="footer">
     <div class="container">
-        <p>Sistem Pendaftaran Pelatihan Masyarakat</p>
+        <p>Sistem PelatihanKu</p>
     </div>
 </footer>
 </body>

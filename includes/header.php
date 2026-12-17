@@ -9,14 +9,15 @@ $user = current_user();
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= htmlspecialchars($page_title ?? 'Pendaftaran Pelatihan Masyarakat') ?></title>
+    <title><?= htmlspecialchars($page_title ?? 'PelatihanKu') ?></title>
     <link rel="stylesheet" href="<?= $base_path ?>assets/style.css">
 </head>
 <body>
 <header class="navbar">
     <div class="container nav-inner">
-        <a href="<?= $base_path ?>index.php" class="brand">
-            <span class="brand-green">PENDAFTARAN</span> <span class="brand-dark">PELATIHAN</span>
+        <a href="<?= $base_path ?>index.php" class="brand" style="display: flex; align-items: center; gap: 10px;">
+            <img src="<?= $base_path ?>assets/img/logo-pelatihanku.png" alt="Logo PelatihanKu" style="height: 38px; width: auto;">
+            <span><span class="brand-green">Pelatihan</span><span class="brand-dark">Ku</span></span>
         </a>
         <nav class="nav-links">
             <a href="<?= $base_path ?>index.php" class="<?= $active_page === 'beranda' ? 'active' : '' ?>">Beranda</a>
